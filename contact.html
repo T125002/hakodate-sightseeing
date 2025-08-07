@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ - 函館観光案内</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <h1 class="logo">函館観光案内</h1>
+    <img src="images/pexels-travelers_tw-1445512897-30025377.jpg" alt="ヘッダー背景" class="header-img">
+    <nav class="nav">
+      <a href="index.html">観光スポット</a>
+      <a href="about.html">歴史</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+  </header>
+  <!-- メイン -->
+  <main class="main-contact">
+    <h1>お問い合わせ</h1>
+    <form class="contact-form" id="contactForm">
+      <label for="name">お名前:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">メールアドレス:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">お問い合わせ内容:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">送信</button>
+    </form>
+    <p id="thankYouMessage" style="display:none;">お問い合わせありがとうございます！</p>
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <img src="images/pexels-minami-okamoto-1451818736-26727382.jpg" alt="フッター背景" class="footer-img">
+     <nav class="nav">
+      <a href="index.html">観光スポット</a>
+      <a href="about.html">歴史</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+    <p>© 2025 函館観光案内</p>
+  </footer>
+
+
+  <script>
+    // フォーム送信イベント処理
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("thankYouMessage").style.display = "block";
+      console.log("お問い合わせが送信されました。");
+    });
+  </script>
+</body>
+</html>
